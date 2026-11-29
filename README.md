@@ -17,7 +17,8 @@ A free-first, evidence-driven research framework for discovering and validating 
 10. [First Run Checklist](09_FIRST_RUN_CHECKLIST.md) — repeatable manual daily workflow.
 11. [Tools Roadmap](tools/README.md) — staged free-first automation plan.
 12. [Candidate CSV Template](data/candidates_template.csv) — machine-readable candidate register.
-13. [Crypto Scanner V2 Checkpoint](12_CRYPTO_SCANNER_V2_DESIGN_CHECKPOINT_2026-11-29.md) — verified CoinPaprika taxonomy findings and next implementation steps.
+13. [Crypto Scanner V2 Design Checkpoint](12_CRYPTO_SCANNER_V2_DESIGN_CHECKPOINT_2026-11-29.md) — initial taxonomy research and V2 design.
+14. [Crypto Scanner V2.1 Execution Checkpoint](13_CRYPTO_SCANNER_V2_1_CHECKPOINT_2026-11-29.md) — tested V2.1 run, alias-ID audit and publication status.
 
 ## Market modules
 - [Crypto](markets/crypto/README.md)
